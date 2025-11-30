@@ -6,7 +6,7 @@ app = Flask(__name__)
 CORS(app)
 
 # Configure Gemini API
-GEMINI_API_KEY = "AIzaSyAokakNrae5dPRM-JhqrWOxV_rIgACoVao"
+GEMINI_API_KEY = "ENTER YOUR API KEY HERE"
 client = genai.Client(api_key=GEMINI_API_KEY)
 
 @app.route('/')

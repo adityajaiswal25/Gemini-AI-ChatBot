@@ -1,6 +1,6 @@
 from google import genai
 
-GEMINI_API_KEY = "AIzaSyAokakNrae5dPRM-JhqrWOxV_rIgACoVao"
+GEMINI_API_KEY = "ENTER YOUR API KEY HERE"
 client = genai.Client(api_key=GEMINI_API_KEY)
 
 response = client.models.generate_content(

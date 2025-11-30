@@ -133,11 +133,7 @@ The application includes comprehensive error handling:
 
 ## API Configuration
 
-The Gemini API key is configured in `main.py`. For production use, consider:
 
-- Using environment variables: `os.getenv('GEMINI_API_KEY')`
-- Storing the key in a secure configuration file
-- Using a secrets management service like AWS Secrets Manager or Azure Key Vault
 
 **Security Note:** Never commit API keys to version control.
 
